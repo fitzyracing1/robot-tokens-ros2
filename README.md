@@ -14,13 +14,11 @@ publisher and timer.
 ## Install
 
 ```bash
-pip install git+https://github.com/fitzyracing1/robot-tokens-ros2.git@feat/initial
+pip install git+https://github.com/fitzyracing1/robot-tokens-ros2
 ```
 
-Until the implementation PR is merged, install from the `feat/initial` branch
-as shown. The package depends on
-[robot-tokens](https://github.com/fitzyracing1/robot-tokens) (also from
-`feat/initial` until that PR is merged).
+The package depends on
+[robot-tokens](https://github.com/fitzyracing1/robot-tokens) (from that repo's `main` branch).
 
 ## Usage
 
